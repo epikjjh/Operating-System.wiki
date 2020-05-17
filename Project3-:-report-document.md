@@ -4,9 +4,11 @@
 ## Implementation
 #### First of all, I modified proc.h and types.h to implement basic LWP operations.
 - proc.h
+
 ![proc_header](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/180c8f2c6cb0377abd0e112a81200f9c/proc_header.PNG)
 
 - types.h
+
 ![type_header](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/3399a6842ca9f606162797c75a0ce363/type_header.PNG)
 
 ### 1. thread_create
@@ -118,8 +120,10 @@
 
 ### Pipe test
 - When creating thread, I opened file descriptor.(Like fork system call)
+
 ![fileopen](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/1ad948481413486cdd6d485caf2a569c/fileopen.PNG)
 - In exit system call, I close all open files.
+
 ![fileclose](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/1f067cb6f77f749001130aaed26b62e8/fileclose.PNG)
 
 - Problem situation & solution
@@ -136,4 +140,8 @@
 
 ## Result
 - Except stride test2, test case performs well.
-![result1](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/e5a1680cfc70923aa533ba78a6aea6df/result1.PNG)![result2](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/2be8b6e8404f4e22bba1e8335b7f3eb1/result2.PNG)![result3](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/5292af2a1b28f64bb36b07390d7f529c/result3.PNG)![result4](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/3cc8d3b1eb7cfb217c9e66605c0807fe/result4.PNG)
+
+![result1](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/e5a1680cfc70923aa533ba78a6aea6df/result1.PNG)
+![result2](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/2be8b6e8404f4e22bba1e8335b7f3eb1/result2.PNG)
+![result3](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/5292af2a1b28f64bb36b07390d7f529c/result3.PNG)
+![result4](https://hconnect.hanyang.ac.kr/2017_ELE3021_13066/2017_ELE3021_2015004248/uploads/3cc8d3b1eb7cfb217c9e66605c0807fe/result4.PNG)
